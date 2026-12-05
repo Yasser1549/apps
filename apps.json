@@ -1,3 +1,4 @@
+
 [
   {
     "id": "quran",
@@ -16,5 +17,13 @@
     "desc": "تطبيق صيدليتي. حمّله وثبّته على أندرويد.",
     "apk": "https://github.com/Yasser1549/apps/releases/download/Sydalit-v1.0/Sydality.apk",
     "web": ""
+  },
+  {
+    "id": "sumed",
+    "img": "sumed.jpg",
+    "icon": "🏋️",
+    "name": "SUMED",
+    "desc": "تطبيق SUMED لتفاصيل الورديات والعهد والإجازات.",
+    "web": "https://www.appcreator24.com/app4262802-9dokmy"
   }
 ]
