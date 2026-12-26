@@ -27,10 +27,29 @@
   },
   {
     "id": "tuktukuber",
-    "img": "tuktuk.png",
+    "img": "https://www.appcreator24.com/srv/imgs/gen/4253811_ico.png?v=2",
     "icon": "🛺",
     "name": "تكتكوبر",
-    "desc": "اطلب توكتوك واتفق على السعر مع السائق بسهولة.",
+    "desc": "توصيلك براحة وثقة وأمان.",
+    "apk": "https://apk.e-droid.net/apk/app4253811-dxc7jr.apk?v=2",
     "web": "https://www.appcreator24.com/app4253811-dxc7jr"
+  },
+  {
+    "id": "basmati",
+    "img": "https://www.appcreator24.com/srv/imgs/gen/4267010_ico.png?v=2",
+    "icon": "🕘",
+    "name": "بصمتى",
+    "desc": "حضور وانصراف الموظفين.",
+    "apk": "https://apk.e-droid.net/apk/app4267010-e4xtyq.apk?v=2",
+    "web": "https://www.appcreator24.com/app4267010-e4xtyq"
+  },
+  {
+    "id": "dawaa",
+    "img": "https://www.appcreator24.com/srv/imgs/gen/4259841_ico.png?v=2",
+    "icon": "🩺",
+    "name": "تعريف الدواء والأعراض",
+    "desc": "معلومات عن استخدام الأدوية والأعراض المبدئية، ولا يغني عن الطبيب أو الصيدلي.",
+    "apk": "https://apk.e-droid.net/apk/app4259841-8xvi5t.apk?v=2",
+    "web": "https://www.appcreator24.com/app4259841-8xvi5t"
   }
 ]
