@@ -1,4 +1,3 @@
-
 [
   {
     "id": "quran",
@@ -25,5 +24,13 @@
     "name": "SUMED",
     "desc": "تطبيق SUMED لتفاصيل الورديات والعهد والإجازات.",
     "web": "https://www.appcreator24.com/app4262802-9dokmy"
+  },
+  {
+    "id": "tuktukuber",
+    "img": "tuktuk.png",
+    "icon": "🛺",
+    "name": "تكتكوبر",
+    "desc": "اطلب توكتوك واتفق على السعر مع السائق بسهولة.",
+    "web": "https://www.appcreator24.com/app4253811-dxc7jr"
   }
 ]
